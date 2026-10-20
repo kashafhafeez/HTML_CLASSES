@@ -1,0 +1,187 @@
+# HTML PRACTICAL ASSIGNMENTS
+## Beginner to Professional Level
+
+**Subject:** Web Designing  
+**Topic:** HTML (HyperText Markup Language)  
+**Purpose:** To help students learn HTML tags through practical activities and build complete web pages independently.
+
+---
+
+# 🟢 LEVEL 1: BASIC (BEGINNER LEVEL)
+
+## Task 1: My First Heading and Paragraph
+
+**HTML Tags to Learn:** `<h1>`, `<h2>`, `<p>`, `<br>`, `<hr>`
+
+**Objective:** Learn how to create headings, paragraphs, line breaks, and horizontal lines.
+
+**Instructions:**
+
+1. Create a simple HTML page.
+2. Write your name inside the main heading using the `<h1>` tag. Example: "My Name Is Ali."
+3. Write your favourite hobby inside a subheading using the `<h2>` tag. Example: "I Love Cricket."
+4. Write a short paragraph of 2–3 lines about yourself using the `<p>` tag.
+5. Use the `<br>` tag to create a line break inside your paragraph.
+6. Use the `<hr>` tag at the end to create a horizontal line.
+
+**Expected Result:** A simple personal introduction page containing headings, a paragraph, and a horizontal line.
+
+## Task 2: Text Formatting in HTML
+
+**HTML Tags to Learn:** `<b>`, `<i>`, `<u>`, `<mark>`, `<small>`, `<sub>`, `<sup>`
+
+**Objective:** Learn how to format text using different HTML tags.
+
+**Instructions:**
+
+1. Write a paragraph about yourself.
+2. Make your favourite food **bold** using the `<b>` tag.
+3. Write your school's name in *italic* using the `<i>` tag.
+4. Underline your favourite subject using the `<u>` tag.
+5. Highlight an important word using the `<mark>` tag.
+6. Write a small note using the `<small>` tag.
+7. Write the chemical formula for water as H₂O using the `<sub>` tag.
+8. Write 10th Class using the `<sup>` tag to display the ordinal suffix as superscript.
+
+**Expected Result:** A paragraph demonstrating all seven text-formatting tags.
+
+---
+
+# 🟡 LEVEL 2: INTERMEDIATE
+
+## Task 3: Creating Lists and Hyperlinks
+
+**HTML Tags to Learn:** `<ul>`, `<ol>`, `<li>`, `<a>`
+
+**Objective:** Learn how to create lists and add clickable hyperlinks to a webpage.
+
+**Instructions:**
+
+1. Create a webpage titled "My Favourite Things."
+2. Create an unordered list using `<ul>` and `<li>` to display three favourite games.
+3. Create an ordered list using `<ol>` and `<li>` to display three daily activities, from morning to night.
+4. Add a hyperlink to Google or YouTube using the `<a>` tag.
+5. Use `target="_blank"` to open the website in a new tab.
+6. Add meaningful link text, such as "Visit Google."
+
+**Expected Result:** A webpage containing a bullet list, a numbered list, and a clickable hyperlink.
+
+## Task 4: Adding Images, Audio, and Video
+
+**HTML Tags to Learn:** `<img>`, `<audio>`, `<video>`
+
+**Objective:** Learn how to add multimedia content to a webpage.
+
+**Instructions:**
+
+1. Add an image using the `<img>` tag.
+2. Use the `src` attribute to specify the image path.
+3. Use the `alt` attribute to provide a description of the image.
+4. Set the image dimensions using the `width` and `height` attributes.
+5. Add an audio clip using the `<audio>` tag with the `controls` attribute.
+6. Add a video using the `<video>` tag with the `controls` and `width` attributes.
+7. Ensure that the image, audio, and video files are available in the correct folder.
+
+**Expected Result:** A multimedia webpage displaying an image with playable audio and video.
+
+---
+
+# 🟠 LEVEL 3: UPPER-INTERMEDIATE
+
+## Task 5: Creating a School Timetable
+
+**HTML Tags to Learn:** `<table>`, `<tr>`, `<th>`, `<td>`, `<thead>`, `<tbody>`
+
+**HTML Attributes to Learn:** `border`
+
+**Objective:** Learn how to organize information in rows and columns using HTML tables.
+
+**Instructions:**
+
+1. Create a school timetable using the `<table>` tag.
+2. Add a visible border using `border="1"` for this beginner exercise.
+3. Use `<thead>` to group the table's heading row.
+4. Use `<th>` to display column headings, such as Day, Time, and Subject.
+5. Use `<tbody>` to group the timetable data.
+6. Use `<tr>` to create rows and `<td>` to insert data.
+7. Include at least three rows and three columns.
+8. Add different subjects and timings to your timetable.
+
+**Expected Result:** A properly organized school timetable containing headings and data.
+
+**Note:** The `border` attribute is used here for learning purposes. CSS is the recommended way to style table borders in modern websites.
+
+## Task 6: Student Sign-Up Form
+
+**HTML Tags to Learn:** `<form>`, `<label>`, `<input>`, `<textarea>`, `<select>`, `<option>`, `<button>`
+
+**Input Types to Learn:** `text`, `number`, `email`, `password`, `radio`, `checkbox`, `submit`
+
+**Objective:** Learn how to collect student information through an HTML form.
+
+**Instructions:**
+
+Create a Student Sign-Up Form containing the following fields:
+
+1. **Full Name:** Use `<input type="text">`.
+2. **Age:** Use `<input type="number">`.
+3. **Email Address:** Use `<input type="email">`.
+4. **Password:** Use `<input type="password">`.
+5. **Gender:** Use radio buttons to select one option.
+6. **Hobbies:** Use checkboxes to select multiple options.
+7. **Class:** Create a dropdown menu using `<select>` and `<option>`.
+8. **Feedback:** Use `<textarea>` to allow students to write a message.
+9. **Submit Button:** Use `<button type="submit">`.
+10. Add a descriptive `<label>` for every form field.
+11. Use appropriate `name`, `id`, and `required` attributes where needed.
+12. Make sure related radio buttons share the same `name` attribute.
+
+**Expected Result:** A student registration form with text fields, radio buttons, checkboxes, a dropdown menu, a message box, and a submit button.
+
+**Note:** HTML creates the form interface. Storing submitted information requires additional backend code or a form-processing service.
+
+---
+
+# 🔴 LEVEL 4: ADVANCED (PROFESSIONAL LEVEL)
+
+## Task 7: Creating a Semantic Webpage Layout
+
+**HTML Tags to Learn:** `<header>`, `<nav>`, `<main>`, `<section>`, `<article>`, `<aside>`, `<footer>`
+
+**Objective:** Learn how to organize a webpage using semantic HTML elements.
+
+**Instructions:**
+
+Create a mini website with the following structure:
+
+1. **Header:** Add the website title and a logo or heading using `<header>`.
+2. **Navigation Bar:** Add Home, About Us, and Contact Us links inside `<nav>`.
+3. **Main Content:** Use `<main>` to contain the primary content of the webpage.
+4. **Section:** Create a content section using `<section>`.
+5. **Article:** Add an article inside the section using `<article>`.
+6. **Sidebar:** Use `<aside>` to display additional links, announcements, or notices.
+7. **Footer:** Use `<footer>` to display a copyright notice and social media links.
+8. Use meaningful headings to organize the content.
+9. Ensure that the navigation links point to the appropriate sections or pages.
+
+**Expected Result:** A well-structured mini website using semantic HTML elements.
+
+## Task 8: Pro Challenge – Complete Student Profile Website
+
+**HTML Tags to Learn:** All previously covered tags, including `<iframe>`, `<details>`, and `<summary>`.
+
+**Objective:** Combine previously learned HTML concepts to build a complete student portfolio webpage.
+
+**Instructions:**
+
+1. **Header:** Add your name and website title.
+2. **Navigation Bar:** Add links to Home, About, Skills, Results, and Contact sections.
+3. **Personal Profile:** Add your profile picture, name, and a short introduction.
+4. **Hobbies:** Display your hobbies using an unordered list.
+5. **Skills:** Create a list of your HTML and other computer skills.
+6. **Interactive Element:** Use `<details>` and `<summary>` to create a collapsible section titled "Click to See My Secret Hobby."
+7. **Embedded Content:** Use `<iframe>` to embed a suitable YouTube video or a Google Map.
+8. **Results Card:** Create a table showing subjects, marks, and grades.
+9. **Contact Form:** Include name, email, message, and a submit button.
+10. **Footer:** Add a copyright notice and relevant social media links.
+11. Use headings, paragraphs, text-formatting

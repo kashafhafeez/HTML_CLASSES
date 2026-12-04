@@ -1,0 +1,50 @@
+💻 HTML Task: My Coding Website
+Create a website named "Code With Me".
+
+Your Requirements
+Create a main heading: Code With Me using <h1>.
+
+Write a welcome line using <p>:
+
+Make the word HTML bold using <b>.
+
+Make the word Welcome italic using <i>.
+
+Write a paragraph about coding.
+
+Create an unordered list <ul> containing:
+
+HTML
+
+CSS
+
+JavaScript
+
+Create an ordered list <ol> containing 4 steps to learn coding.
+
+Add a coding image using <img>.
+
+Add three website links using <a>:
+
+Google
+
+W3Schools
+
+YouTube
+
+Add a video using <video>:
+
+Video width should be 400px.
+
+Add controls.
+
+Use <source> to add your video.
+
+Use <u> to underline the words HTML, CSS and JavaScript.
+
+Use <mark> to highlight the word Coding.
+
+Extra Challenge ⭐
+Add a horizontal line using <hr>.
+
+Add a line break using <br>
